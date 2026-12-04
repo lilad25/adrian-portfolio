@@ -15,3 +15,4 @@ React, Tailwind CSS, Vite, Laravel, MySQL, Git and web deployment.
 ## Connect
 - [LinkedIn](https://www.linkedin.com/in/adrian-n-badon-ab6338454/)
 - [Email](mailto:adrianbadon25@gmail.com)
+- [Personal portfolio](https://adrianbadon.vercel.app/)
