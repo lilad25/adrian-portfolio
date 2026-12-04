@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.env*
+
+# Portfolio local files
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+!.env.example
+portfolio-backup*/
+*.before-darkmode
+
+# V8 launch safety
+node_modules/
+dist/
+.vercel/
+.env*
+!.env.example
+portfolio-backup*/
+*.before-darkmode
+*.bak
+public/Screenshot*.png
+public/Screenshot*.jpg
+public/Screenshot*.jpeg

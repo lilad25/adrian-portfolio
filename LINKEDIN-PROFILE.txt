@@ -1,0 +1,10 @@
+Headline
+BSIT Student | Aspiring Software Developer & UI/UX Designer | Open to IT Internship Opportunities
+
+About
+I am a fourth-year BS Information Technology student at the University of Cebu, expected to graduate in 2027. I contributed to UI/UX design and application development for QRpass, a team-developed campus item registration and verification system. I am interested in practical web development, responsive interfaces and continuous learning. My work experience includes image annotation and customer service. I am seeking internship opportunities to develop my skills and contribute to a team.
+
+Featured
+QRpass: https://qrpass-campus.vercel.app/
+
+Review availability and skills before publishing.
